@@ -28,3 +28,7 @@ Magnifying glass app with selectable zoom levels (`1.5x`, `2x`, `3x`, `4x`) and 
 ### Notes
 - Create a new SwiftUI App target in Xcode (iOS 16+) and drop the files from `ios/Loupe/` into it.
 - Add `NSCameraUsageDescription` to the target's Info.plist (e.g. "Loupe uses the camera as a live magnifier.") for the Camera tab.
+
+## License
+
+[MIT](LICENSE)
