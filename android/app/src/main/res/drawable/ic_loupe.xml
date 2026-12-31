@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glass lens with handle; stays inside the 66dp adaptive-icon safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Handle, drawn first so the lens edge overlaps its neck. -->
+    <path
+        android:pathData="M62,62L73,73"
+        android:strokeLineCap="round"
+        android:strokeWidth="9">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endColor="#C3D3F5"
+                android:endX="73"
+                android:endY="73"
+                android:startColor="#FFFFFF"
+                android:startX="62"
+                android:startY="62"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+    <!-- Glass body, brightest where the light hits. -->
+    <path android:pathData="M49,31a18,18 0,1 1,0 36a18,18 0,1 1,0 -36z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="42"
+                android:centerY="41"
+                android:gradientRadius="28"
+                android:type="radial">
+                <item
+                    android:color="#8CFFFFFF"
+                    android:offset="0" />
+                <item
+                    android:color="#1FFFFFFF"
+                    android:offset="0.65" />
+                <item
+                    android:color="#4DBFE0FF"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Polished edge: no solid border, only light catching the rim. -->
+    <path
+        android:pathData="M49,31a18,18 0,1 1,0 36a18,18 0,1 1,0 -36z"
+        android:strokeWidth="4.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="62"
+                android:endY="62"
+                android:startX="36"
+                android:startY="36"
+                android:type="linear">
+                <item
+                    android:color="#FFFFFFFF"
+                    android:offset="0" />
+                <item
+                    android:color="#B3FFFFFF"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FFFFFFFF"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular highlight. -->
+    <path
+        android:pathData="M38.5,47a11,11 0,0 1,8.5 -8.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+</vector>
